@@ -10,7 +10,7 @@
 - listing.html: tässä on kaikki yrityksen vuokrattavat koneet, kaikki tarvitsevat myös tätä sivua.
 ## 4. Rautalankamallit kuvina, upotettuna
 ![Etusivu puhelimella](wireframes/index-mobiili.png)
-![Konelista puhelimella](wireframes/listing-mobiili.png)
+<img src="wireframes/index-mobiili.png" alt="Etusivu puhelimella" width="280"> <img src="wireframes/listing-mobiili.png" alt="Konelista puhelimella" width="280">
 ## 5. Kolme oikeaa sivustoa linkkeineen
 ## 6. Sävy ja kolme ydinviestiä
 ## 7. Mitä tarvitsemme teiltä, ja mitä käytetään sillä välin
