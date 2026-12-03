@@ -9,7 +9,8 @@
 - contact.html: tässä on yrityksen yhteystiedot, kaikki tarvitsevat näitä.
 - listing.html: tässä on kaikki yrityksen vuokrattavat koneet, kaikki tarvitsevat myös tätä sivua.
 ## 4. Rautalankamallit kuvina, upotettuna
-<img src="wireframes/index-mobiili.png" alt="Etusivu puhelimella" width="280"> <img src="wireframes/listing-mobiili.png" alt="Konelista puhelimella" width="280"></img>
+<img src="wireframes/index-mobiili.png" alt="Etusivu puhelimella" width="280"></img> 
+<img src="wireframes/listing-mobiili.png" alt="Konelista puhelimella" width="380"></img>
 ## 5. Kolme oikeaa sivustoa linkkeineen
 ## 6. Sävy ja kolme ydinviestiä
 ## 7. Mitä tarvitsemme teiltä, ja mitä käytetään sillä välin
